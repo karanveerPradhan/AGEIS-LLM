@@ -8,8 +8,7 @@ AEGIS LLM is a server-side AI security gateway and firewall that treats Large La
 The Model Proposes. Code Decides. — A deterministic LLM firewall protecting AI applications against prompt injection and data exfiltration.
 
 
-
-https://agent-6b165c9ec3d0fe26--promptshield-application.netlify.app/
+https://promptshield-applica-tlfp.bolt.host
 
 
 ---
