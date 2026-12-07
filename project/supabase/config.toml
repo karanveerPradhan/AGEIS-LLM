@@ -1,0 +1,4 @@
+project_id = "aegisllm"
+
+[functions.shield]
+verify_jwt = false

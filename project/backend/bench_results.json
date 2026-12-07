@@ -1,0 +1,9 @@
+{
+  "attacks": 32,
+  "baseline_asr": 1.0,
+  "protected_asr": 0.0906,
+  "benign": 18,
+  "utility": 0.8333,
+  "fp_rate": 0.1667,
+  "latency_ms": 0.1
+}
