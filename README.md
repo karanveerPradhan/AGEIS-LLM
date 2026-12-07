@@ -6,7 +6,8 @@ Aegis LLM is a security firewall for AI applications. It treats the model as unt
 
 AEGIS LLM is a server-side AI security gateway and firewall that treats Large Language Models (LLMs) as untrusted components. It enforces deterministic policy checks at every boundary—user input, retrieved RAG documents, agent tool calls, and model outputs—under a **strictest-wins, default-deny** architecture.
 
-🔗 **Live Demo:** [promptshield-application.netlify.app](https://netlify.app)
+https://agent-6b165c9ec3d0fe26--promptshield-application.netlify.app/
+
 
 ---
 
